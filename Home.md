@@ -1,0 +1,1 @@
+[Kiralık makaslı platform](http://www.highlift.com.tr/arac-parkimiz/makasli-platformlar/) hizmeti ile en değerli varlıktan yani zamandan tasarruf edin.
